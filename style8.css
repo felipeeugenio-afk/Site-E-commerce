@@ -1,0 +1,155 @@
+*{ margin: 0;
+    box-sizing: border-box;}
+    
+body { font-family: "Poppins", sans-serif;}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+header {
+    padding: 10px 0;
+    height: 15vh;
+    background-color: #3250B1;
+}
+
+.nac {
+    display: grid;
+    margin: 50px;
+    margin-top: 35px;
+    align-items: center;
+}
+
+.nac-link{
+    font-size: 24px;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nome2{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+.nac-logo{
+    margin-top: 55px;
+    width: 100%;
+    height: 100%;
+    right: 50px;
+    object-fit: cover;
+}
+
+.a{
+    display: flex;
+    align-items: center;
+}
+
+.b {
+    display: flex;
+}
+
+main {
+    width: 100%;
+    height: 70vh;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.titulo {
+    position: absolute;
+    top: 19%;
+    left: 44%;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.VV {
+    display: flex;
+    background-color: #eaeaea;
+    border-radius: 20px;
+    width: 1000px;
+    
+    align-items: center;
+    gap: 30px;
+    margin-top: 10px;
+}
+
+.CC {
+    display: flex;
+    background-color: #eaeaea;
+    width: 377px;
+    height: 150px;
+    border-radius: 20px;
+    justify-content: center;
+    align-items: center;
+
+    margin-top: 10px;
+
+    h5 {
+        font-size: larger;
+        color: #484848;
+    }
+}
+
+#com {
+    background-color: #061452;
+    width: 250px;
+    height: 50px;
+    color: white;
+    font-weight: 800;
+    font-size: 20px;
+    border-radius: 10px;
+    align-self: center;
+    justify-content: center;
+
+    margin-top: 10px;
+}
+
+#com2 {
+    background-color: #C3C5CA;
+    width: 250px;
+    height: 50px;
+    color: #040D37;
+    font-weight: 800;
+    font-size: 20px;
+    border-radius: 10px;
+    align-self: center;
+    justify-content: center;
+
+    margin-top: 10px;
+}
+
+footer {
+    height: 26vh;
+    background-color: #3250B1;
+    padding-top: 50px;
+    color: rgb(255, 255, 255);
+}
+
+footer>ul {
+    display: inline-block;
+    width: 17%;
+    list-style: none;
+    vertical-align: top;
+}
+
+.log {
+    display: flex;
+    width: 85%;
+}
+
+h2 {
+    margin-bottom: 25px;
+}
+
+footer li {
+    font-size: 1em;
+}
